@@ -4,7 +4,7 @@ Este é um repositório de teste para praticar o fluxo de Pull Request no GitHub
 
 ## Sobre
 
-Esse repositorio foi criado para exercitar o fluxo de contribuição: branch, commit, push e abertura de PR.
+Esse repositório foi criado para exercitar o fluxo de contribuição: branch, commit, push e abertura de PR.
 
 ## Como contribuir
 
